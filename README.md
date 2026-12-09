@@ -87,6 +87,7 @@ Every entry links to the official site or the canonical repository. This space m
 - [opcode](https://github.com/winfunc/opcode) - Desktop app and toolkit for running Claude Code sessions, custom agents and sandboxes.
 - [OpenEvolve](https://github.com/algorithmicsuperintelligence/openevolve) - Evolutionary coding agent that improves programs against a scoring function.
 - [OpenHands](https://github.com/OpenHands/OpenHands) - Open platform for agents that write code, run commands and browse the web.
+- [Orkas](https://github.com/Orkas-AI/Orkas) - MIT-licensed desktop app that coordinates coding tasks with its ProductDeveloper specialist and installed agents such as Claude Code, Codex and OpenCode.
 - [Plandex](https://github.com/plandex-ai/plandex) - Terminal agent built for large multi-file tasks, with a diff sandbox and version control.
 - [SWE-agent](https://github.com/SWE-agent/SWE-agent) - Research agent from Princeton that fixes GitHub issues through an agent-computer interface.
 - [Tabby](https://github.com/TabbyML/tabby) - Self-hosted coding assistant with completions, chat and repository context.
