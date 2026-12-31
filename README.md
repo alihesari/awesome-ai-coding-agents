@@ -165,6 +165,7 @@ Every entry links to the official site or the canonical repository. This space m
 - [awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code) - Commands, hooks, skills and workflows for Claude Code.
 - [awesome-cli-coding-agents](https://github.com/bradAGI/awesome-cli-coding-agents) - Directory focused on terminal-native agents and the harnesses around them.
 - [awesome-copilot](https://github.com/github/awesome-copilot) - Community instructions, prompts, agents and skills for GitHub Copilot.
+- [awesome-local-coding-agents](https://github.com/andreglegg/awesome-local-coding-agents) - Curated CLI coding agents for local language models, with documented backend support and reproducible benchmark methodology.
 - [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) - MCP servers that give agents access to tools and data.
 
 ## Contributing
